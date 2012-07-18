@@ -1,1 +1,1 @@
-[Change Log](ChangeLog)
+[Change Log](https://github.com/sapiens/SqlFu/wiki/ChangeLog)
