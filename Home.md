@@ -1,1 +1,1 @@
-Welcome to the SqlFu wiki!
+[Change Log](ChangeLog)
