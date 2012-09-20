@@ -4,7 +4,8 @@
 
 ## MySql
 ### Primary Key
-* using btree | hash
+* using=btree
+* using=hash
 
 ## Sqlite
 
