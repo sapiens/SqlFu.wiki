@@ -1,11 +1,15 @@
+Work In Progress - Not Released
 ### Sql Server
-**Primary Key, UNIQUE**
+**Column**
+* ROWGUIDCOL
+* SPARSE
+**Primary Key, Unique**
 * clustered | nonclustered
 
 ### MySql
 **Primary Key**
-* using=btree
-* using=hash
+* using:btree
+* using:hash
 
 ### Sqlite
 
