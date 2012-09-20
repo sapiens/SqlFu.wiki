@@ -1,5 +1,5 @@
 ## Sql Server
-### Primary Key
+### Primary Key, UNIQUE
 * clustered | nonclustered
 
 ## MySql
