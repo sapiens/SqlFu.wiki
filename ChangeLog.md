@@ -4,7 +4,7 @@
 * Added support for stored procedures - WiP
 * DbAccess now implements IAccessDb interface, much easier to unit test
 * (possible breaking change) Renamed DBType to DbEngine for better clarity.
-* renamed ExecuteScalar<T> to GetValue<T>. But you can still use the old method for now, only it's marked as obsolete
+* renamed ExecuteScalar<T> to GetValue<T>. But you can still use the old method for now but it's marked as obsolete
 * The DefaultComplexTypeMapper (aka multi poco mapper) now knows to map Nullable(T),TimeSpan,Enum, CultureInfo.
 * Misc bug fixed.
 
