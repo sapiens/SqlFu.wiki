@@ -1,7 +1,7 @@
 **ver. 1.2.0 (unreleased)**
 * Added fluent interface for DDL generation support - WiP
-* Added migrations support - WiP
-* Added support for stored procedures - WiP
+* Added migrations support
+* Added support for stored procedures
 * DbAccess now implements IAccessDb interface, much easier to unit test
 * (possible breaking change) Renamed DBType to DbEngine for better clarity.
 * renamed ExecuteScalar<T> to GetValue<T>. But you can still use the old method for now but it's marked as obsolete
