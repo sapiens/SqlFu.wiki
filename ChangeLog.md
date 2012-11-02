@@ -1,6 +1,6 @@
 **ver. 1.2.0 (unreleased)**
 * Added fluent interface for DDL generation support - WiP
-* Added migrations support
+* Added database schema migration support
 * Added support for stored procedures
 * DbAccess now implements IAccessDb interface, much easier to unit test
 * (possible breaking change) Renamed DBType to DbEngine for better clarity.
