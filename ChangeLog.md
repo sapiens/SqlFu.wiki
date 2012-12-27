@@ -7,7 +7,7 @@
 * (possible breaking change) Renamed DBType to DbEngine for better clarity.
 * Renamed ExecuteScalar<T> to GetValue<T>. You can still use the old method, but it's marked as obsolete
 * The DefaultComplexTypeMapper (aka multi poco mapper) now knows how to map Nullable(T),TimeSpan,Enum, CultureInfo.
-* Misc bug fixed.
+* Misc bugs fixed and improvements.
 
 **ver. 1.1.0**
 * Added support for SQLite and SQlServerCE 4
