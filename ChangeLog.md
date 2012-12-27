@@ -1,4 +1,4 @@
-**ver. 1.2.0 (unreleased)**
+**ver. 1.2.0**
 * Added database migrations support
 * Added fluent interface for DDL generation support (SqlServer, Mysql, Postgres, partial Sqlite )
 * Added support for stored procedures
