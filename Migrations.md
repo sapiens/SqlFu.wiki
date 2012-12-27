@@ -1,1 +1,1 @@
-# Easier Database Migrations
+## Easier Database Migrations
