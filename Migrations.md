@@ -22,7 +22,7 @@ Let's define some tasks
     }
 ```
 
-There are 2 important things: the MigrationAttribute and the AbstractMigrationTask class. Both are needed in order to define a migration task.
+There are 2 important things: the **MigrationAttribute** and the **AbstractMigrationTask** class. Both are needed in order to define a migration task.
 
 ```csharp
 [Migration("1.0.0","1.0.1",SchemaName = "Users")]
