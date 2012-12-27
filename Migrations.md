@@ -44,5 +44,22 @@ The _AbstractMigrationTask_ is the base class from which any task should inherit
 ```
 The above task marks a migration from the version 1.0.0 to 1.0.1 for the Users schema. 
 
+### Running Tasks
 
-to be continued
+At the absolute minimum you need only this, when the app starts
+
+```csharp
+var db= new DbAccess("myConnection");
+ DatabaseMigration.ConfigureFor(db).SearchAssemblyOf<UserInstallerTask>().PerformAutomaticMigrations();
+```
+
+The Automatic Migrator will install/upgrade all the migration schemas found in the specified assembly. By default, it's assumed that the migrations tasks have a parameterless constructor  i.e they don't have dependencies. If you're using a DI Container, it can be used for the migrations.
+```csharp
+DatabaseMigration.ConfigureFor(db)
+ .SearchAssemblyOf<UserInstallerTask>()
+ .WithResolver([an implementation of IContainerScope])
+ .WithLogger(LogHelper.DefaultLogger)
+ .PerformAutomaticMigrations();
+```
+
+For details on how to implement _IContainerScope_ [see this](https://bitbucket.org/sapiensworks/caveman-tools/wiki/Container)
