@@ -24,6 +24,10 @@ Let's define some tasks
 
 There are 2 important things: the **MigrationAttribute** and the **AbstractMigrationTask** class. Both are needed in order to define a migration task.
 
+If a [Migration] lacks the NextVersion it's considered to be the 'installer' task. You **MUST** have one installer task. Also for this case, you can set the Priority property (higher means more important) which will be used by hhe migration manager to execute migrations in the desired order. The Priority property has effect ONLY on the installer task, it's ignored for upgrading tasks.
+
+The _AbstractMigrationTask_ is the base class from which any task should inherit.
+
 ```csharp
 [Migration("1.0.0","1.0.1",SchemaName = "Users")]
     public class UsersUpdate101:AbstractMigrationTask
@@ -38,8 +42,7 @@ There are 2 important things: the **MigrationAttribute** and the **AbstractMigra
         }
     }
 ```
-The above task marks a migration from the version 1.0.0 to 1.0.1 for the Users schema. If a [Migration] lacks the NextVersion it's considered to be the 'installer' task. You MUST have one installer task. Also for this case, you can set the Priority property (higher means more important) which will be used by hhe migration manager to execute migrations in the desired order. The Priority property has effect ONLY on the installer task, it's ignored for upgrading tasks.
+The above task marks a migration from the version 1.0.0 to 1.0.1 for the Users schema. 
 
-The _AbstractMigrationTask_ is the base class from which any task should inherit. 
 
 to be continued
