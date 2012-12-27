@@ -53,7 +53,7 @@ var db= new DbAccess("myConnection");
  DatabaseMigration.ConfigureFor(db).SearchAssemblyOf<UserInstallerTask>().PerformAutomaticMigrations();
 ```
 
-The Automatic Migrator will install/upgrade all the migration schemas found in the specified assembly. By default, it's assumed that the migrations tasks have a parameterless constructor  i.e they don't have dependencies. If you're using a DI Container, it can be used for the migrations.
+The Automatic Migrator will install/upgrade all the migration schemas found in the specified assembly. By default, it's assumed that the migrations tasks have a parameterless constructor  i.e they don't have dependencies. If you're using a DI Container, you need to wrap it in an implementation of _IContainerScope_.
 ```csharp
 DatabaseMigration.ConfigureFor(db)
  .SearchAssemblyOf<UserInstallerTask>()
