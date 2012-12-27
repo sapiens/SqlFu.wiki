@@ -2,5 +2,5 @@
 
 ## Features
 
-* [Database Migrations support](Migrations) - _new_(1.2.0+)
-* [Fluent DDL Builder](Builder) - _new_ (1.2.0+)
+* [Database Migrations support](Migrations) - **new!** (1.2.0+)
+* [Fluent DDL Builder](Builder) - **new!** (1.2.0+)
