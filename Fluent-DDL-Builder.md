@@ -68,7 +68,9 @@ You can customize items in a couple of ways:
     * **AddCustom** - Adds a new index only for that db. Full definition must be provided.
     * **RedefineAs** - The builder will use the provided definition.  You must provide the complete index definition.
     * **SetOptions** - Use the [DbEngine]Options class to access supported options.
+
 ### Automatic Way
+
 You can create the script directly from a POCO, then customize it further
 ```csharp
 [Table("Users",CreationOptions=IfTableExists.DropIt)]
