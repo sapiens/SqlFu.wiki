@@ -44,8 +44,16 @@ builder.ExecuteDDL();
 * If _size_ is not specified, it's assumed to be maximum size
 * By default, every column is nullable
 * Constraint and index names are optional, however is good practice to have them, especially if you want to customize things for a specific rdbms.
+* It isn't required to add the constraints when adding the columns. You can add them later via the [builder].**Constraints** property. Same with indexes.
 * Some rdbms specific options are supported, as shown in the example above.
 * Don't forget this is a way of writing DDL scripts using C#, it's not a mapper.
 
 ### Customize script for different rdbms
-todo
+Usually, the builder knows how to deal with each of the supported rdbms to generate a valid script. However, sometimes you want to have more control when dealing with a certain db or to activate specific options (in the example, we set the option that for MySql the table engine should be InnoDb).
+
+The supported db specific options are available as "[Dbengine]Options". If you can't find an option, it means it isn't supported.
+
+You can customize items in a couple of ways:
+* Columns
+** **RedefineAs** - tell the builder to use the provided definition for that column. The definition must not contain the column name;
+** **SetColumnOptions** - Use the [DbEngin]Options class to access supported options
