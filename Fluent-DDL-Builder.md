@@ -41,8 +41,8 @@ builder.ExecuteDDL();
 ```
 
 **Some guidelines**
-* If _size_ is not specified, it's assumed to be maximum size
-* By default, every column is nullable
+* If _size_ is not specified, it's assumed to be maximum size.
+* By default, every column is nullable.
 * Constraint and index names are optional, however is good practice to have them, especially if you want to customize things for a specific rdbms.
 * It isn't required to add the constraints when adding the columns. You can add them later via the [builder].**Constraints** property. Same with indexes.
 * Some rdbms specific options are supported, as shown in the example above.
@@ -55,5 +55,13 @@ The supported db specific options are available as "[Dbengine]Options". If you c
 
 You can customize items in a couple of ways:
 * Columns
-    * **RedefineAs** - tell the builder to use the provided definition for that column. The definition must not contain the column name;
-    * **SetColumnOptions** - Use the [DbEngin]Options class to access supported options
+    * **RedefineAs** - Tell the builder to use the provided definition for that column. The definition must not contain the column name.
+    * **SetColumnOptions** - Use the [DbEngin]Options class to access supported options.
+* Constraints
+    * **Redefine** - The builder will use the provided definition.  You must provide the complete definition including constraint name.
+    * **AddConstraint** - Adds a new constraint only for that db. Same rules for definition as for Redefine.
+    * **PrimaryKeyOptions** - Use the [DbEngin]Options class to access supported options.
+* Index
+    * **AddCustom** - Adds a new index only for that db. Full definition must be provided.
+    * **RedefineAs** - The builder will use the provided definition.  You must provide the complete index definition.
+    * **SetOptions** - Use the [DbEngin]Options class to access supported options.
