@@ -51,17 +51,17 @@ builder.ExecuteDDL();
 ### Customize script for different rdbms
 Usually, the builder knows how to deal with each of the supported rdbms to generate a valid script. However, sometimes you want to have more control when dealing with a certain db or to activate specific options (in the example, we set the option that for MySql the table engine should be InnoDb).
 
-The supported db specific options are available as "[Dbengine]Options". If you can't find an option, it means it isn't supported.
+The supported db specific options are available as "[DbEngine]Options". If you can't find an option, it means it isn't supported.
 
 You can customize items in a couple of ways:
 * Columns
     * **RedefineAs** - Tell the builder to use the provided definition for that column. The definition must not contain the column name.
-    * **SetColumnOptions** - Use the [DbEngin]Options class to access supported options.
+    * **SetColumnOptions** - Use the [DbEngine]Options class to access supported options.
 * Constraints
     * **Redefine** - The builder will use the provided definition.  You must provide the complete definition including constraint name.
     * **AddConstraint** - Adds a new constraint only for that db. Same rules for definition as for Redefine.
-    * **PrimaryKeyOptions** - Use the [DbEngin]Options class to access supported options.
+    * **PrimaryKeyOptions** - Use the [DbEngine]Options class to access supported options.
 * Index
     * **AddCustom** - Adds a new index only for that db. Full definition must be provided.
     * **RedefineAs** - The builder will use the provided definition.  You must provide the complete index definition.
-    * **SetOptions** - Use the [DbEngin]Options class to access supported options.
+    * **SetOptions** - Use the [DbEngine]Options class to access supported options.
