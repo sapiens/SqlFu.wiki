@@ -102,4 +102,8 @@ builder.ExecuteDDL();
 **Things to know**
 * When creating the script from a POCO , columns are not Nullable by default. This is obvious for value types like int, however for strings, if you want to be nullable you have to use the **[ColumnOptions]** attribute and set the IsNullable property to true.
 * Enums are considered to be the underlying type (Int32 for 99% of cases).  If you want to be treated as strings, use the **[InsertAsString]** attribute
-* 
+* You can set how many **[Index]** attributes you need, but only one **[PrimaryKey]** . You can create multi column pk or index.
+
+##  Generating an Alter Table script
+
+todo
