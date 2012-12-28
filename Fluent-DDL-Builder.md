@@ -1,4 +1,4 @@
-The fluent builder is a helper that makes easier the writing of Create/Alter table scripts. It is **NOT** an object to table mapper and it will never be. It's designed to support most common DDL features so that it's usable in the majority of real life usage cases.
+The fluent builder is a helper that makes easier the writing of Create/Alter table scripts. Basically you're using C# instead of Sql. It is **NOT** an object to table mapper and it will never be. It's designed to support most common DDL features so that it's usable in the majority of real life usage cases.
 
 Supported databases
 * SqlServer
@@ -108,4 +108,41 @@ builder.ExecuteDDL();
 
 ##  Generating an Alter Table script
 
-todo
+You can add/modify/drop columns and you can add/drop constraints and indexes.
+
+**Note**: Sqlite provider doesn't support this type of builder.
+
+```csharp
+var builder=db.DatabaseTools.GetAlterTableBuilder("users");
+
+//write alter column, some examples
+builder.Columns.Change("Name")
+    .RenameTo("Name1")
+    .SetDefault("test")
+    .DropDefault()
+    .SetNullable(true)
+    .SetType(DbType.Int)
+    .SetCollation("CI_AI_Latin_General");
+
+//adding new columns
+builder.Columns.Add("Another",DbType.Int32);
+
+//drop column
+builder.Columns.Drop("Name").WithoutOptions();
+
+//dropping column with db specific options
+builder.Columns.Drop("Name")
+    .WithOptionsForDatabase(DbEngine.PostgreSQL,
+                            PostgresOptions.Drop.Column(DropOptionType.Cascade))
+
+//dropping named constraints
+builder.Constraints.Drop("uk_email").WithoutOptions();
+
+//drop primary key
+builder.Constraints.DropPrimaryKey().WithoutOptions();
+
+//drop index
+builder.Indexes.Drop("ix_email").WithoutOptions();
+
+builder.ExecuteDDL();
+```
