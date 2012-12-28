@@ -8,8 +8,8 @@ Supported databases
 * Postgres
 * Sqlite - partially, only create table scripts
 
-# Generating a Create Table script
-## The manual way
+## Generating a Create Table script
+### The manual way
 ```csharp
 var db= new DbAccess("sqlConnection");
 var builder= db.DatabaseTools.GetCreateTableBuilder("MessageQueue", IfTableExists.DropIt);
