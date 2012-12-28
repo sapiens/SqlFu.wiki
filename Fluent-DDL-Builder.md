@@ -55,5 +55,5 @@ The supported db specific options are available as "[Dbengine]Options". If you c
 
 You can customize items in a couple of ways:
 * Columns
-** **RedefineAs** - tell the builder to use the provided definition for that column. The definition must not contain the column name;
-** **SetColumnOptions** - Use the [DbEngin]Options class to access supported options
+    * **RedefineAs** - tell the builder to use the provided definition for that column. The definition must not contain the column name;
+    * **SetColumnOptions** - Use the [DbEngin]Options class to access supported options
