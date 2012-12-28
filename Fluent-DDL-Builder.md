@@ -1,5 +1,3 @@
-**Fluent DDL Builder**
-
 The fluent builder is a helper that makes easier the writing of Create/Alter table scripts. It is **NOT** an object to table mapper and it will never be. It's designed to support most common DDL features so that it's usable in the majority of real life usage cases.
 
 Supported databases
