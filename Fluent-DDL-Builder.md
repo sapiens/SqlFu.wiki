@@ -36,6 +36,9 @@ builder.TableOptionsFor(DbEngine.MySql, MySqlOptions.Table.EngineIs(TableEngineT
 //create unique index
 builder.Indexes.AddIndexOn("Name", true);
 
+//show generated script
+Console.WriteLine(builder.GetSql());
+
 //execute generated script
 builder.ExecuteDDL();
 ```
@@ -65,3 +68,38 @@ You can customize items in a couple of ways:
     * **AddCustom** - Adds a new index only for that db. Full definition must be provided.
     * **RedefineAs** - The builder will use the provided definition.  You must provide the complete index definition.
     * **SetOptions** - Use the [DbEngine]Options class to access supported options.
+### Automatic Way
+You can create the script directly from a POCO, then customize it further
+```csharp
+[Table("Users",CreationOptions=IfTableExists.DropIt)]
+[PrimaryKey("Id",AutoIncrement = true,Name="PK_Users")]
+[Index("Email",Name="ix_email",IsUnique=true)]
+public class User
+{
+    public int Id {get;set;}
+
+    [ColumnOptions(Size = "50")]
+    public string Name {get;set;}
+    public string Email {get;set;}
+    public DateTime RegisteredAt { get; set; }
+    public Guid? InternalId {get;set;}
+
+    [RedefineFor(DbEngine.MySql, "enum('Member','Admin')")]  
+    [ColumnOptions(DefaultValue = "Member",Size = "50")]
+    public string Rights {get;set;}
+    public MyEnum Something {get;set;}
+
+   [ForeignKey("ParentTable","ParentColumn",OnDelete = ForeignKeyRelationCascade.Cascade)]
+    public int FkExample {get;set;} 
+}
+
+var builder=db.DatabaseTools.GetCreateTableBuilder<User>();
+
+//customize it further
+builder.TableOptionsFor(DbEngine.MySql,MySqlOptions.Table.EngineIs(TableEngineType.InnoDb));
+builder.ExecuteDDL();
+```
+**Things to know**
+* When creating the script from a POCO , columns are not Nullable by default. This is obvious for value types like int, however for strings, if you want to be nullable you have to use the **[ColumnOptions]** attribute and set the IsNullable property to true.
+* Enums are considered to be the underlying type (Int32 for 99% of cases).  If you want to be treated as strings, use the **[InsertAsString]** attribute
+* 
