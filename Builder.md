@@ -8,8 +8,8 @@ Supported databases
 * Postgres
 * Sqlite - partially, only create table scripts
 
-## Generating a Create Table script
-### The manual way
+# Generating a Create Table script
+## The manual way
 ```csharp
 var db= new DbAccess("sqlConnection");
 var builder= db.DatabaseTools.GetCreateTableBuilder("MessageQueue", IfTableExists.DropIt);
@@ -37,9 +37,17 @@ builder.TableOptionsFor(DbEngine.MySql, MySqlOptions.Table.EngineIs(TableEngineT
 
 //create unique index
 builder.Indexes.AddIndexOn("Name", true);
+
+//execute generated script
+builder.ExecuteDDL();
 ```
 
 **Some guidelines**
 * If _size_ is not specified, it's assumed to be maximum size
 * By default, every column is nullable
-* Constraint and index names are optional
+* Constraint and index names are optional, however is good practice to have them, especially if you want to customize things for a specific rdbms.
+* Some rdbms specific options are supported, as shown in the example above.
+* Don't forget this is a way of writing DDL scripts using C#, it's not a mapper.
+
+### Customize script for different rdbms
+todo
