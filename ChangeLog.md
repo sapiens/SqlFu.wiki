@@ -1,3 +1,7 @@
+**ver. 1.2.1**
+* updated for CavemanTools 1.6.1
+* MySql provider will store DateTimeOffset as DateTime
+
 **ver. 1.2.0**
 * Added database migrations support
 * Added fluent interface for DDL generation support (SqlServer, Mysql, Postgres, partial Sqlite )
