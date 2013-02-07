@@ -1,4 +1,5 @@
-Some extensions method were added where you can specify a query criteria using typed expressions (see Readme for examples).
+Some extensions method were added where you can specify a query criteria using typed expressions (see [Readme](https://github.com/sapiens/SqlFu) for examples).
+
 A few .Net methods and properties are supported within a criteria. 
 
 If a column is **string**:
