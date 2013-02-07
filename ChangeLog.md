@@ -1,3 +1,11 @@
+**ver. 1.3.1**
+* forgot to add Query<T> extension method
+
+**ver. 1.3.0**
+* dropped Oracle support
+* added extension methods for specifying criteria using typed expressions
+* fixed Insert for SqlCe
+
 **ver. 1.2.1**
 * updated for CavemanTools 1.6.1
 * MySql provider will store DateTimeOffset as DateTime
