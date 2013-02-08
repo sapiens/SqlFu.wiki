@@ -32,10 +32,6 @@ The _AbstractMigrationTask_ is the base class from which any task should inherit
 [Migration("1.0.0","1.0.1",SchemaName = "Users")]
     public class UsersUpdate101:AbstractMigrationTask
     {
-        public InstallerTask()
-        {
-            
-        }
         public override void Execute(IAccessDb db)
         {
            //do db stuff
