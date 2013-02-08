@@ -11,7 +11,7 @@ Let's define some tasks
  [Migration("1.0.2",SchemaName = "Users",Priority = 3)]
     public class UserInstallerTask:AbstractMigrationTask
     {
-        public InstallerTask()
+        public UserInstallerTask()
         {
             
         }
