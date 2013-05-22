@@ -1,3 +1,8 @@
+**ver. 1.4.0**
+* Improved performance (~10%)
+* Handled a case with PagedQuery where the db provider returned the result of "select count(*)" as long 
+* Added extension CreateTable<T> to IAccessDb
+
 **ver. 1.3.1**
 * forgot to add Query<T> extension method
 
