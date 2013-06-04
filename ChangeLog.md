@@ -1,3 +1,6 @@
+** ver. 1.4.1**
+* Escape identifier method accounts for user already escaped names 
+
 **ver. 1.4.0**
 * Improved performance (~10%)
 * Handled a case with PagedQuery where the db provider returned the result of "select count(*)" as long 
