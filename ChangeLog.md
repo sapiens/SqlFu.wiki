@@ -1,3 +1,12 @@
+**ver. 2.0.0 (unreleased)**
+* breaking changes - not compatible with v1
+** Replaced DbAccess (IAccessDb) with DbConnection
+** All functionality is implemented via extension methods
+* targets .net 4.5 also
+* added async methods (.net 4.5 only)
+* improved performance, especially when dealing with dynamic
+* misc bugs fixed
+
 **ver. 1.4.1**
 * Escape identifier method accounts for user already escaped names 
 
