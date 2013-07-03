@@ -9,7 +9,7 @@ Supported databases
 ## Generating a Create Table script
 ### The manual way
 ```csharp
-var db= new DbAccess("sqlConnection");
+var db= SqlFuDao.GetConnection();
 var builder= db.DatabaseTools.GetCreateTableBuilder("MessageQueue", IfTableExists.DropIt);
 builder.Columns
             .Add("Id", DbType.Int64, isNullable: false, autoIncrement: true).AsPrimaryKey("PK_store")
@@ -41,6 +41,8 @@ Console.WriteLine(builder.GetSql());
 
 //execute generated script
 builder.ExecuteDDL();
+
+db.Dispose();
 ```
 
 **Some guidelines**
