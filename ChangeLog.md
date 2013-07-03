@@ -1,4 +1,4 @@
-**ver. 2.0.0 (unreleased)**
+**ver. 2.0.0**
 * Breaking changes - not compatible with v1
  * Replaced DbAccess (IAccessDb) with DbConnection
  * All functionality is implemented via extension methods
