@@ -97,7 +97,7 @@ public class User
     public int FkExample {get;set;} 
 }
 
-var builder=db.DatabaseTools.GetCreateTableBuilder<User>();
+var builder=db.DatabaseTools().GetCreateTableBuilder<User>();
 
 //customize it further
 builder.TableOptionsFor(DbEngine.MySql,MySqlOptions.Table.EngineIs(TableEngineType.InnoDb));
@@ -115,7 +115,7 @@ You can add/modify/drop columns and you can add/drop constraints and indexes.
 **Note**: Sqlite provider doesn't support this type of builder.
 
 ```csharp
-var builder=db.DatabaseTools.GetAlterTableBuilder("users");
+var builder=db.DatabaseTools().GetAlterTableBuilder("users");
 
 //write alter column, some examples
 builder.Columns.Change("Name")
