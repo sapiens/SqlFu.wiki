@@ -1,8 +1,8 @@
 Now it's easier to do some generic db management. 
 
 ```csharp
-var db= new DbAccess("sqlConnection");
-var tools=db.DatabaseTools;
+var db= SqlFuDao.GetConnection();
+var tools=db.DatabaseTools();
 
 tools.TableExists("Name","dbo");
 
