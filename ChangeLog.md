@@ -1,3 +1,7 @@
+**ver. 2.0.1 (unreleased)**
+* POCOs can have non public constructors
+* Can map to private properties
+
 **ver. 2.0.0**
 * Breaking changes - not compatible with v1
  * Replaced DbAccess (IAccessDb) with DbConnection
