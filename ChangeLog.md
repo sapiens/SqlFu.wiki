@@ -1,4 +1,8 @@
-**ver. 2.0.1 (unreleased)**
+**ver. 2.1.0**
+* Added support for multiple resultsets (thanks Matt Sollars)
+* Added simple Query<T>()
+* SqlFuConnection can use an existing DbConnection
+* Fixed known bugs
 * POCOs can have non public constructors
 * Can map to private properties
 
