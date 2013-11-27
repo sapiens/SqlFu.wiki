@@ -1,5 +1,5 @@
-### Keeping your POCOs clean
-* create your POCO
+### Keeping The POCOs Clean
+* create the POCO
 * create a 'buddy' class which will hold the SqlFu attributes
 * decorate the POCO with **[MetadataType(typeof(BuddyClass))]**
  * or create the POCO as partial classes and one of them will be decorated with [MetadataType]
