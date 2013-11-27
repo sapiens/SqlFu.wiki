@@ -1,5 +1,5 @@
 **ver. 2.2.0**
-* Added support for Poco buddy classes.
+* Added support for Poco buddy classes (thanks CaspianCanuck)
 
 **ver. 2.1.0**
 * Added support for multiple resultsets (thanks Matt Sollars)
