@@ -2,10 +2,10 @@
 
 * create your POCO
 * create a 'buddy' class which will hold the SqlFu attributes
-* decorate the POCO with [MetadataType(typeof(BuddyClass))]
+* decorate the POCO with **[MetadataType(typeof(BuddyClass))]**
  * or create the POCO as partial classes and one of them will be decorated with [MetadataType]
 
-```c#
+```csharp
  public partial class User
     {
     
