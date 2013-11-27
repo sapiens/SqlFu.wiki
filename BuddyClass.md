@@ -5,6 +5,7 @@
  * or create the POCO as partial classes and one of them will be decorated with [MetadataType]
 
 ```csharp
+
  public partial class User
     {
     
@@ -24,6 +25,7 @@
       
         public string OK { get; set; }
     }
+
     [Table("Users")]
     [Index("Email", Name = "ix_email")]
     [PrimaryKey("Id", AutoIncrement = true, Name = "PK_Users")]
@@ -46,4 +48,5 @@
     {
         
     }
+
 ````
