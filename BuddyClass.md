@@ -5,7 +5,6 @@
  * or create the POCO as partial classes and one of them will be decorated with [MetadataType]
 
 ```csharp
-
  public partial class User
     {
     
@@ -48,5 +47,4 @@
     {
         
     }
-
-````
+```
