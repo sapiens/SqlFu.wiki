@@ -1,5 +1,4 @@
 ### Keeping your POCOs clean
-
 * create your POCO
 * create a 'buddy' class which will hold the SqlFu attributes
 * decorate the POCO with **[MetadataType(typeof(BuddyClass))]**
@@ -25,15 +24,6 @@
       
         public string OK { get; set; }
     }
-
-
-    [MetadataType(typeof(UserMetaData))]
-    public partial class User
-    {
-        
-    }
-
-
     [Table("Users")]
     [Index("Email", Name = "ix_email")]
     [PrimaryKey("Id", AutoIncrement = true, Name = "PK_Users")]
@@ -51,4 +41,9 @@
     }
 
 
+    [MetadataType(typeof(UserMetaData))]
+    public partial class User
+    {
+        
+    }
 ````
