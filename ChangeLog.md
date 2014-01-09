@@ -1,3 +1,7 @@
+**ver. 2.2.1**
+* Sqlite DDL bugs fixed (thanks CharlesW)
+* Other bug fixing
+
 **ver. 2.2.0**
 * Added support for Poco buddy classes (thanks CaspianCanuck)
 
