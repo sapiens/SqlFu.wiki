@@ -1,3 +1,17 @@
+**ver. 2.3.0**
+* added Upsert method
+* to keep the query compatible with other db engines, the identifiers
+(columns, table names etc) should be escaped with the specific engine
+rules. For ease of use, you can write the sql in a 'neutral' way marking
+the identifiers you want escaped.
+Example: select $id from $table -> select [id] from [table]
+
+ This feature is not automatically enabled (for performance reasons), you
+either need to call db.EscapeSql(sql)
+Ex: db.Query<dynamic>(db.EscapeSql(sql),param1) or set to true SqlFuDao.EscapeMarkedIdentifiers
+* PagedQuery now handles correctly long counts
+* fixed paging bug involving 'order by'
+
 **ver. 2.2.1**
 * Sqlite DDL bugs fixed (thanks CharlesW)
 * Other bug fixing
