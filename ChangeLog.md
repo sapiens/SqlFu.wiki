@@ -1,5 +1,5 @@
 **ver. 2.3.2**
-* fixed sql injection bug when using expressions involving _Contains_ , _StartsWith_ , _EndsWith_ 
+* fixed sql injection bug when using string expressions involving _Contains_ , _StartsWith_ , _EndsWith_ 
 
 **ver. 2.3.1**
 * fixed bugs
