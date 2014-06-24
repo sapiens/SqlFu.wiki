@@ -1,3 +1,6 @@
+**ver. 2.3.3**
+* fixed nuget package's dependency version
+
 **ver. 2.3.2**
 * fixed sql injection bug when using string expressions involving _Contains_ , _StartsWith_ , _EndsWith_ 
 
