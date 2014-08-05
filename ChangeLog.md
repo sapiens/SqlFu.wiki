@@ -1,3 +1,6 @@
+**ver. 2.3.5**
+* properly fixed a previous bug
+
 **ver. 2.3.4**
 * fixed buddy class support bugs
 
