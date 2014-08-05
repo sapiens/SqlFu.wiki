@@ -1,4 +1,7 @@
 **ver. 2.3.3**
+* fixed buddy class support bugs
+
+**ver. 2.3.3**
 * fixed nuget package's dependency version
 
 **ver. 2.3.2**
