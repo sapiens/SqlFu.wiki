@@ -10,7 +10,7 @@ Supported databases
 ### The manual way
 ```csharp
 var db= SqlFuDao.GetConnection();
-var builder= db.DatabaseTools.GetCreateTableBuilder("MessageQueue", IfTableExists.DropIt);
+var builder= db.DatabaseTools().GetCreateTableBuilder("MessageQueue", IfTableExists.DropIt);
 builder.Columns
             .Add("Id", DbType.Int64, isNullable: false, autoIncrement: true).AsPrimaryKey("PK_store")
             .Add("MessageId", DbType.Guid, isNullable: false).AsUnique("UK_MessageQueueStore")
