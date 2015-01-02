@@ -123,7 +123,7 @@ builder.Columns.Change("Name")
     .SetDefault("test")
     .DropDefault()
     .SetNullable(true)
-    .SetType(DbType.Int)
+    .SetType(DbType.Int32)
     .SetCollation("CI_AI_Latin_General");
 
 //adding new columns
@@ -135,7 +135,7 @@ builder.Columns.Drop("Name").WithoutOptions();
 //dropping column with db specific options
 builder.Columns.Drop("Name")
     .WithOptionsForDatabase(DbEngine.PostgreSQL,
-                            PostgresOptions.Drop.Column(DropOptionType.Cascade))
+                            PostgresOptions.Drop.Column(DropOptionType.Cascade));
 
 //dropping named constraints
 builder.Constraints.Drop("uk_email").WithoutOptions();
