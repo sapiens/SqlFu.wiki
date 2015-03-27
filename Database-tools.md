@@ -17,4 +17,6 @@ tools.TableHasColumn("Table","Column");
 tools.TableHasPrimaryKey("Table");
 
 tools.GetPrimaryKeyName("Table")'
+
+tools.GetCreateTableBuilder<T>().ExecuteDDL();
 ```
