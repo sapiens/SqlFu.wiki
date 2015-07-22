@@ -1,3 +1,6 @@
+**ver. 2.3.6**
+* fixed bug in Insert(string, object). The bug made the helper ignore any [Ignore],[QueryOnly],[InsertAsString]
+
 **ver. 2.3.5**
 * properly fixed a previous bug
 
