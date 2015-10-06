@@ -1,3 +1,6 @@
+**ver. 2.3.10**
+* fixed bug (.net 4.6) in handling enums when writing criteria expressions. It now uses the underlying (int) instead of string.
+
 **ver. 2.3.6**
 * fixed bug in Insert(string, object). The bug made the helper ignore any [Ignore],[QueryOnly],[InsertAsString]
 
