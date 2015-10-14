@@ -1,3 +1,6 @@
+**ver. 2.3.11**
+* fixed case when using `Contains` on a empty list [#54](https://github.com/sapiens/SqlFu/issues/54). Thanks @wolfascu 
+
 **ver. 2.3.10**
 * fixed bug (.net 4.6) in handling enums when writing criteria expressions. It now uses the underlying (int) instead of string.
 
