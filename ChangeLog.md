@@ -1,3 +1,6 @@
+**ver. 2.3.12**
+* Sql is cached per provider now
+
 **ver. 2.3.11**
 * fixed case when using `Contains` on a empty list [#54](https://github.com/sapiens/SqlFu/issues/54). Thanks @wolfascu 
 
