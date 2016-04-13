@@ -1,3 +1,6 @@
+**ver. 2.3.13**
+* nuget spec file update
+
 **ver. 2.3.12**
 * Sql is cached per provider now
 
