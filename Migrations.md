@@ -1,4 +1,5 @@
-**Easier Database Migrations**
+## Obsolete
+**Easier Database Migrations (v2 only)**
 
 Migrations support helps you to setup/upgrade the db schema, code first and organized. In a nutshell, you define migrations tasks grouped organized by a 'schema' (no direct relation to a database schema) that will be executed in a certain order. SqlFu also provides an Automatic Migrations feature which will keep track of the schema versions.
 
