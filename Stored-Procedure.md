@@ -1,3 +1,4 @@
+## Obsolete 
 Usage
 ```csharp
 var result=db.ExecuteStoredProcedure("SProcName",new{ Id=2, Name="A Name", _Data=0})
