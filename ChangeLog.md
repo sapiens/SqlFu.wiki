@@ -1,3 +1,6 @@
+**ver. 3.0.0**
+* Lots of things changed. See readme.
+
 **ver. 2.3.13**
 * nuget spec file update
 
