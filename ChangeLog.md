@@ -1,3 +1,6 @@
+**ver. 3.0.1**
+* .NET Core RC2 support
+
 **ver. 3.0.0**
 * Lots of things changed. See readme.
 
