@@ -4,6 +4,10 @@
 **ver. 3.0.0**
 * Lots of things changed. See readme.
 
+**ver. 2.3.14**
+* fixed [bug](https://github.com/sapiens/SqlFu/issues/86)
+* fixed [pagination](https://github.com/sapiens/SqlFu/pull/85) Thanks @mateanticevic
+
 **ver. 2.3.13**
 * nuget spec file update
 
