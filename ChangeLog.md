@@ -1,4 +1,4 @@
-**ver. 3.2.0**
+**ver. 3.2.1**
 * bugfix in `WhereIf` method
 
 **ver. 3.2.0**
