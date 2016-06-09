@@ -1,4 +1,7 @@
 **ver. 3.2.0**
+* bugfix in `WhereIf` method
+
+**ver. 3.2.0**
 * datetime2 is default DateTime type for SqlServer
 * added methods to sql builder to write sql only if a specified condition is true
 
