@@ -1,3 +1,10 @@
+**ver. 3.2.0**
+* datetime2 is default DateTime type for SqlServer
+* added methods to sql builder to write sql only if a specified condition is true
+
+**ver. 3.1.0** (unreleased)
+* added option to use '*' when selecting all columns
+
 **ver. 3.0.1**
 * .NET Core RC2 support
 
