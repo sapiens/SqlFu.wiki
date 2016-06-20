@@ -1,3 +1,9 @@
+**ver. 3.3.0**
+* fixed bug in multipoco mapping
+* added alternative syntax 
+* `HandleTransientErrors(Async)` marked as obsolete, replaced with `RetryOnTransientError(Async)`
+
+
 **ver. 3.2.1**
 * bugfix in `WhereIf` method
 
