@@ -1,3 +1,6 @@
+**ver. 3.3.1**
+* Updated for .net Core RTM
+
 **ver. 3.3.0**
 * fixed bug in multipoco mapping
 * added alternative syntax 
