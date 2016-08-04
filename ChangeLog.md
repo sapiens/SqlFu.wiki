@@ -1,3 +1,6 @@
+**ver. 3.3.2**
+* Bug fix [#89](https://github.com/sapiens/SqlFu/issues/89) - Thanks @gideonkorir
+
 **ver. 3.3.1**
 * Updated for .net Core RTM
 
