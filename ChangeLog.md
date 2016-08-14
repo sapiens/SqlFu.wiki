@@ -1,3 +1,6 @@
+**ver. 3.3.3**
+* Fixed concurrency bug in TableInfoFactory
+
 **ver. 3.3.2**
 * Bug fix [#89](https://github.com/sapiens/SqlFu/issues/89) - Thanks @gideonkorir
 
