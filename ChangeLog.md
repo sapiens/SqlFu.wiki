@@ -1,3 +1,6 @@
+**ver. 3.3.4**
+* Fixed concurrency bug in TableInfo cache #93
+
 **ver. 3.3.3**
 * Fixed concurrency bug in TableInfoFactory
 
