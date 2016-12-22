@@ -24,3 +24,4 @@ Simple queries involving strings should work without change, I've tried to maint
 
 * Migrations support
 * Table attributes. There is still a `[Table]` but different and it should be used as last resort. Best thing is to configure the table creation with plain sql (via some migration script/tool) or using the strongly typed storage creator class. It's important to mention that no attributes are used to map things from objects to tables, because SqlFu is not an ORM.
+* Buddy class
