@@ -1,4 +1,4 @@
-# Adding builder support for sql functions
+# Adding strongly typed support for any sql function
 
 SqlFu builders comes with support for common sql functions, but in practice you might need specific db functions. This page is a tutorial on how to implement the needed functions as extensions methods to be used with a sql builder. It's a medium difficulty task and it requires basic knowledge of using expressions.
 
