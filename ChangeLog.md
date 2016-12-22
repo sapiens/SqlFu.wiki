@@ -1,3 +1,6 @@
+**ver. 3.3.5**
+* refactored db provider expressions support
+
 **ver. 3.3.4**
 * Fixed concurrency bug in TableInfo cache [#93](https://github.com/sapiens/SqlFu/issues/93)
 
