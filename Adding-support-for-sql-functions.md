@@ -83,7 +83,7 @@ Remember that `MyFunctions` inherits from `DbProviderExpressions` so it is a pro
 
 And that's it! You can now add support for any sql function you want for any db engine.
 
-#### Usage
+#### Usage example
 
 ```csharp
 _db.QueryValue(q => q.From<User>().Select(d => d.DateDiff(TSqlDatePart.Hour, d.CreatedOn, DateTime.Now.AddHours(3))));
