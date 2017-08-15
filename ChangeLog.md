@@ -1,3 +1,9 @@
+**ver 3.4.0**
+ * Transient resilience is implicit now, you don't need anymore to wrap everything in ugly lambdas (that are obsolete now). It just works.
+ * Simplified configuration to support multiple dbs. See the updated example.
+ * Added option to override the connection string everytime you're creating a new connection.
+ * Everything related to table creation or data migration is marked obsolete. 
+
 **ver. 3.3.5**
 * refactored db provider expressions support
 
