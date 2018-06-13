@@ -1,3 +1,7 @@
+**ver. 4.0.0**
+ * Added more configuration options when using a class as a data source/destination. These are used by the helpers.
+
+
 **ver 3.4.0**
  * Transient resilience is implicit now, you don't need anymore to wrap everything in ugly lambdas (that are obsolete now). It just works.
  * Simplified configuration to support multiple dbs. See the updated example.
