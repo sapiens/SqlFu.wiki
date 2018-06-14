@@ -1,6 +1,9 @@
 **ver. 4.0.0**
  * Added more configuration options when using a class as a data source/destination. These are used by the helpers.
-
+ * Removed everything related to table creation 
+ * Transient resilience is a strategy that can be configured
+ * Added quick update helper
+ * Added quick query using formattable strings
 
 **ver 3.4.0**
  * Transient resilience is implicit now, you don't need anymore to wrap everything in ugly lambdas (that are obsolete now). It just works.
