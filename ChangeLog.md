@@ -1,3 +1,6 @@
+**ver. 4.0.2**
+* fixed issue when inserting row, with no PK column configured
+
 **ver. 4.0.0**
  * Added more configuration options when using a class as a data source/destination. These are used by the helpers.
  * Removed everything related to table creation 
