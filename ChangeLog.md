@@ -1,3 +1,7 @@
+**ver. 4.2.0**
+* Added new helpers
+* fixed enum handling bugs when using the strongly typed builder
+
 **ver. 4.0.2**
 * fixed issue when inserting row, with no PK column configured
 
